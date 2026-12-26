@@ -1,0 +1,14 @@
+# 학습자 답변과 기록은 올리지 않는다
+runtime/
+outputs/
+smoke_output/
+
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+*.sqlite
+*.eml
